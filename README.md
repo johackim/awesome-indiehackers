@@ -1,7 +1,5 @@
 # Awesome Indie Hackers
 
-> 📣 **Sponsor** · [Whop](https://go.nli.one/indiehackers): sell software, services and digital products, and get paid worldwide. *(affiliate link)*
-
 ## 🤔 What is an Indie Hacker?
 
 An indie hacker is an independent creator who builds projects and makes money independently, without employees or external funding.
